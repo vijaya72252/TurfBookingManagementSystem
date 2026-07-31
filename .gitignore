@@ -1,0 +1,31 @@
+# Build output
+target/
+build/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.sts4-cache/
+.apt_generated/
+
+# Local secrets
+.env
+*.env.local
+application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+HELP.md
+
+# Frontend
+node_modules/
+dist/
+.vite/
+npm-debug.log*
