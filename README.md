@@ -1,3 +1,5 @@
+> Originally built by [Vijayendra Kumar Dasari](https://github.com/mikey3110). Copied here with the author's permission.
+
 # Turf Booking Management System
 
 A full-stack web application for booking cricket turfs. Players find a turf and book a time slot, turf owners manage their grounds and schedules, and an admin keeps the platform in check.
